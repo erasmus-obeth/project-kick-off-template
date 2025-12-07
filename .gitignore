@@ -1,0 +1,221 @@
+# Git Ignore - Universal Template for Python, Node.js, Java, Go
+
+# ============================================================================
+# PYTHON
+# ============================================================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+venv/
+ENV/
+env/
+.venv
+
+# ============================================================================
+# NODE.JS / NPM / YARN
+# ============================================================================
+
+node_modules/
+package-lock.json
+yarn.lock
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
+build/
+.next/
+out/
+.nuxt/
+.cache/
+.vuepress/dist/
+.serverless/
+.fusebox/
+.dynamodb/
+.tern-port
+.pnp
+.pnp.js
+
+# ============================================================================
+# JAVA
+# ============================================================================
+
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+*.log
+.classpath
+.project
+.settings/
+.DS_Store
+*.iml
+*.iws
+*.ipr
+out/
+.idea/
+*.swp
+*.swo
+
+# ============================================================================
+# GO
+# ============================================================================
+
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+.coverage
+coverage.txt
+
+# Go workspace file
+go.work
+
+# Dependency directories
+vendor/
+go.sum
+
+# ============================================================================
+# DATABASE & CONFIGS
+# ============================================================================
+
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+database.yml
+.env
+.env.local
+.env.*.local
+secrets/
+config/secrets/
+credentials.json
+private_key.*
+
+# ============================================================================
+# EDITOR & IDE
+# ============================================================================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.sublime-workspace
+*.sublime-project
+.atom/
+.jshintrc
+.prettierrc
+.editorconfig
+
+# ============================================================================
+# COMPILED & GENERATED
+# ============================================================================
+
+dist/
+build/
+.next/
+*.min.js
+*.min.css
+coverage/
+.nyc_output/
+
+# ============================================================================
+# OS SPECIFIC
+# ============================================================================
+
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.directory
+
+# ============================================================================
+# PROJECT SPECIFIC
+# ============================================================================
+
+temp/
+tmp/
+logs/
+*.log
+local/
+.local/
+uploads/
+downloads/
+.cache/
+.temp/
+
+# ============================================================================
+# CI/CD & DEPLOYMENT
+# ============================================================================
+
+.github/workflows/secrets/
+.gitlab-ci.yml.local
+.circleci/config.yml.local
+docker-compose.override.yml
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
